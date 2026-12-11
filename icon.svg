@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="108" fill="#071026"/>
-  <rect x="18" y="18" width="476" height="476" rx="92" fill="none" stroke="#f59e0b" stroke-width="14"/>
-  <polygon points="148,326 234,134 274,134 248,196 212,276 186,326" fill="#fbbf24"/>
-  <polygon points="318,218 352,186 352,326 318,326" fill="#fbbf24"/>
-  <polygon points="244,296 340,174 316,162 384,128 366,198 354,184 266,312" fill="#f59e0b"/>
-  <text x="256" y="395" font-family="sans-serif" font-weight="900" font-size="64" fill="#fbbf24" text-anchor="middle">GOLD AI</text>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#0b1324" stroke="#f59e0b" stroke-width="20"/>
+  <path d="M168 310 L212 206 L246 206 L202 310 Z" fill="#f59e0b"/>
+  <path d="M234 310 L278 206 L312 206 L268 310 Z" fill="#fbbf24"/>
+  <path d="M286 248 L344 190 L344 244 L318 244 L318 310 L292 310 L292 248 Z" fill="#f59e0b"/>
+  <polygon points="338,176 364,214 312,214" fill="#fbbf24"/>
+  <text x="256" y="388" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="2">GOLD AI</text>
 </svg>
