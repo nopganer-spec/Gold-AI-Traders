@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#0f2147"/>
+      <stop offset="65%" stop-color="#071026"/>
+      <stop offset="100%" stop-color="#020612"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="92" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <!-- Circuit lines -->
+  <g stroke="#38bdf8" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M165 195 H105 L82 172 H48"/>
+    <path d="M150 255 H52"/>
+    <path d="M347 195 H407 L430 172 H464"/>
+    <path d="M362 255 H460"/>
+    <path d="M256 125 V54"/>
+  </g>
+  <g stroke="#fbbf24" stroke-width="3" fill="none" opacity="0.75">
+    <path d="M155 225 H88 L64 205"/>
+    <path d="M155 285 H85 L60 310"/>
+    <path d="M357 225 H424 L448 205"/>
+    <path d="M357 285 H427 L452 310"/>
+  </g>
+  <!-- Candlesticks & Arc -->
+  <path d="M152 208 A108 108 0 0 1 352 178" fill="none" stroke="#fbbf24" stroke-width="4" opacity="0.65"/>
+  <g fill="#fbbf24">
+    <rect x="181" y="175" width="8" height="42"/><rect x="184" y="163" width="2" height="66"/>
+    <rect x="202" y="155" width="8" height="52"/><rect x="205" y="143" width="2" height="76"/>
+    <rect x="223" y="145" width="8" height="38"/><rect x="226" y="133" width="2" height="62"/>
+    <rect x="288" y="148" width="8" height="44"/><rect x="291" y="136" width="2" height="68"/>
+  </g>
+  <!-- Stylized A & I -->
+  <polygon points="148,326 234,134 274,134 248,196 212,276 186,326" fill="url(#gold)"/>
+  <polygon points="318,218 352,186 352,326 318,326" fill="url(#gold)"/>
+  <!-- Gold Bullion & Rising Arrow -->
+  <polygon points="205,294 252,256 274,274 227,312" fill="#fde68a"/>
+  <polygon points="244,296 340,174 316,162 384,128 366,198 354,184 266,312" fill="url(#gold)" stroke="#071026" stroke-width="4"/>
+  <!-- Typography -->
+  <text x="206" y="392" font-family="sans-serif" font-weight="900" font-size="66" fill="url(#gold)" text-anchor="middle">GOLD</text>
+  <text x="354" y="392" font-family="sans-serif" font-weight="900" font-size="66" fill="url(#silver)" text-anchor="middle">AI</text>
+  <text x="256" y="426" font-family="sans-serif" font-weight="800" font-size="22" fill="#fbbf24" text-anchor="middle">GOLD AI TRADERS</text>
+</svg>
